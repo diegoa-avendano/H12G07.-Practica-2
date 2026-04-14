@@ -1,0 +1,3 @@
+Manifest-Version: 1.0
+es.uah.matcomp.mp.el3.a.ejemplo.Main-Class: es.uah.matcomp.mp.el3.a.ejemplo.ejercicio.Main2
+
